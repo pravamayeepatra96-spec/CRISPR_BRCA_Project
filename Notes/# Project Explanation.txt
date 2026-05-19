@@ -1,0 +1,20 @@
+# Project Explanation
+
+This project was done to understand CRISPR guide RNA design using a BRCA-related DNA sequence.
+
+## What I did
+
+I used a DNA sequence and identified possible CRISPR target regions. The guide RNA positions and PAM sites were marked using a CRISPR visualization/design tool.
+
+## Concepts involved
+
+- CRISPR-Cas9
+- CRISPR-Cas12a
+- Guide RNA
+- PAM sequence
+- Target DNA sequence
+- BRCA-related sequence analysis
+
+## Learning outcome
+
+I learned that guide RNA selection depends on the target DNA sequence and nearby PAM sites. Without a suitable PAM site, the Cas enzyme cannot efficiently recognize and cut the target DNA.

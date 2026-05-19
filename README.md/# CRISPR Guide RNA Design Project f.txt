@@ -1,0 +1,52 @@
+# CRISPR Guide RNA Design Project for BRCA Sequence
+
+## Project Overview
+
+This project demonstrates CRISPR guide RNA identification using a BRCA-related DNA sequence. The aim was to identify possible guide RNA regions and nearby PAM sites for CRISPR-Cas systems.
+
+## Objective
+
+To analyze a DNA sequence and identify possible CRISPR guide RNA target regions for Cas9 and Cas12a systems.
+
+## Tools Used
+
+- CRISPR guide RNA design/visualization tool
+- DNA sequence analysis
+- GitHub for project documentation
+- VS Code for file organization
+
+## Files Included
+
+| Folder | Description |
+|---|---|
+| `screenshots/` | Contains project screenshots |
+| `data/` | Contains DNA sequence used for analysis |
+| `results/` | Contains guide RNA and PAM summary |
+| `notes/` | Contains explanation of project concepts |
+
+## Project Screenshot
+
+![CRISPR Guide RNA Design](screenshots/crispr-guide-design.png)
+
+## Key Concepts
+
+### Guide RNA
+
+Guide RNA is a short RNA sequence that directs the Cas enzyme to the target DNA sequence.
+
+### PAM Site
+
+PAM stands for Protospacer Adjacent Motif. It is a short sequence required by Cas enzymes to recognize and cut the DNA.
+
+For example:
+
+- Cas9 commonly recognizes NGG PAM.
+- Cas12a commonly recognizes T-rich PAM sequences.
+
+## Observation
+
+In the analyzed BRCA-related DNA sequence, possible guide RNA regions and PAM sites were identified. The highlighted region represents a possible target sequence for CRISPR-based analysis.
+
+## Learning Outcome
+
+Through this project, I learned how guide RNA regions are selected based on target sequence, PAM availability, and Cas enzyme type.

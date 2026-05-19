@@ -1,0 +1,17 @@
+CRISPR Guide RNA Summary
+
+Project: BRCA-related CRISPR guide RNA identification
+
+Observed guide regions:
+1. Guide_1 Cas9
+2. Guide_2 Cas12a
+
+PAM sites:
+- PAM_brca observed near Cas9 guide
+- PAM_cas12A observed near Cas12a guide
+
+Highlighted target sequence:
+GTATTCTTATGCGAGGGGCGGGG
+
+Observation:
+The sequence contains possible guide RNA target sites suitable for CRISPR-based analysis. Cas9 and Cas12a guide locations were visually identified using the CRISPR design tool.
